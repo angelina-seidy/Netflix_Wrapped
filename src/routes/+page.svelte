@@ -119,7 +119,7 @@
 
 	onMount(() => {
 		(async () => {
-			const antwort = await fetch('/NetflixViewingHistory.csv');
+			const antwort = await fetch('NetflixViewingHistory.csv');
 			const text = await antwort.text();
 			daten = parseNetflix2026(text);
 		})();
@@ -619,6 +619,7 @@
 		</section>
 	{/if}
 </div>
+
 <style>
 	:global(body) {
 		background: #0b0b0b;
